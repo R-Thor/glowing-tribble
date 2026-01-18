@@ -20,14 +20,15 @@ The goal is to keep Windows clean while pushing all tooling, extensions, and run
 
 ---
 
-## 🧱 Project Purpose  
-This repository serves as:
+## 🧱 Project Purpose
+The purpose of this project is to create a Fedora Server environment with Podman installed and configured as a clean, isolated host for sandboxing AI workloads and other specialized development environments using devcontainers. The goal is to provide a reproducible, container‑native platform where each domain — including AI experimentation — runs inside its own isolated devcontainer without polluting the host system.
 
+This repository serves as:
 - A **step‑by‑step installation guide**  
 - A **live troubleshooting log**  
 - A **reference architecture** for container‑native development  
 - A **record of prompts and AI responses** used to build the environment  
-- A **reproducible blueprint** for future rebuilds or onboarding
+- A **reproducible blueprint** for future rebuilds or onboarding  
 
 The project is intentionally iterative and conversational — built through multiple sessions with several AI chat models over the course of two months.  
 Every prompt and response is preserved to document the reasoning behind each decision.
